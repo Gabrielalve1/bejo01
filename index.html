@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorvetes Bêjo | Sorvetes, Açaí e Milk-shakes</title>
+  <meta name="description" content="Sorvetes Bêjo: cardápio digital com sorvetes, açaí, milk-shakes e pedidos pelo WhatsApp." />
+  <meta property="og:title" content="Sorvetes Bêjo" />
+  <meta property="og:description" content="Cardápio digital, sabores especiais e pedidos pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=bejo-1" />
+</head>
+<body>
+  <div class="splash" id="splash">
+    <div class="splash__logo">Bêjo</div>
+    <p>Preparando seu cardápio...</p>
+    <div class="splash__bar"><span></span></div>
+  </div>
+
+  <header class="header">
+    <a href="#inicio" class="brand" aria-label="Sorvetes Bêjo">
+      <span>Bêjo</span>
+      <small>Sorvetes</small>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como-funciona">Como pedir</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#localizacao">Localização</a>
+      <a href="admin.html" class="nav-admin">Admin</a>
+    </nav>
+
+    <a class="header-whats" href="https://wa.me/5516999999999?text=Olá! Vim pelo site da Sorvetes Bêjo e quero fazer um pedido.">Pedir agora</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="hero__content reveal">
+        <span class="eyebrow">Sorvetes • Açaí • Milk-shakes</span>
+        <h1>Um sabor de <span>felicidade</span> em cada colherada.</h1>
+        <p>
+          Monte seu pedido pelo cardápio digital, escolha seus sabores favoritos e chame a Sorvetes Bêjo direto no WhatsApp.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#cardapio" class="btn btn-primary">Ver cardápio</a>
+          <a href="https://wa.me/5516999999999?text=Olá! Quero ver os sabores disponíveis da Sorvetes Bêjo." class="btn btn-secondary">Chamar no WhatsApp</a>
+        </div>
+
+        <div class="hero__stats">
+          <div><strong>+20</strong><small>opções no cardápio</small></div>
+          <div><strong>WhatsApp</strong><small>pedido rápido</small></div>
+          <div><strong>Mobile</strong><small>feito para celular</small></div>
+        </div>
+      </div>
+
+      <div class="hero__card reveal">
+        <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=900&q=80" alt="Sorvete especial da Sorvetes Bêjo">
+        <div>
+          <span>Mais pedido</span>
+          <h3>Taça Bêjo Especial</h3>
+          <p>Sorvete, calda, frutas e cobertura.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="como-funciona">
+      <div class="section-title reveal">
+        <span>Como funciona</span>
+        <h2>Pedido simples, rápido e direto.</h2>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <b>01</b>
+          <h3>Escolha no cardápio</h3>
+          <p>Veja sorvetes, açaí, milk-shakes, copos e combos.</p>
+        </article>
+        <article class="step reveal">
+          <b>02</b>
+          <h3>Adicione ao pedido</h3>
+          <p>Monte sua lista e revise os itens antes de enviar.</p>
+        </article>
+        <article class="step reveal">
+          <b>03</b>
+          <h3>Envie no WhatsApp</h3>
+          <p>O pedido chega pronto para o atendimento confirmar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="cardapio">
+      <div class="section-title reveal">
+        <span>Cardápio digital</span>
+        <h2>Escolha seu sabor favorito.</h2>
+        <p>Produtos demonstrativos. Na versão final entram fotos, sabores e preços oficiais da Sorvetes Bêjo.</p>
+      </div>
+
+      <div class="filters reveal" id="filters">
+        <button class="filter active" data-category="todos">Todos</button>
+        <button class="filter" data-category="sorvetes">Sorvetes</button>
+        <button class="filter" data-category="acai">Açaí</button>
+        <button class="filter" data-category="milkshake">Milk-shake</button>
+        <button class="filter" data-category="combos">Combos</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="section-title reveal">
+        <span>Galeria</span>
+        <h2>Visual doce, moderno e vendável.</h2>
+      </div>
+      <div class="gallery-grid">
+        <img class="reveal" src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=900&q=80" alt="Sorvete colorido">
+        <img class="reveal" src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=80" alt="Casquinha de sorvete">
+        <img class="reveal" src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=900&q=80" alt="Sobremesa gelada">
+        <img class="reveal" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80" alt="Sorvete com cobertura">
+      </div>
+    </section>
+
+    <section class="section business">
+      <div class="business__content reveal">
+        <span>Para a empresa</span>
+        <h2>Mais que um site: uma ferramenta de atendimento.</h2>
+        <p>
+          A proposta é reduzir perguntas repetidas, apresentar o cardápio com mais clareza e fazer o cliente chegar no WhatsApp já sabendo o que quer pedir.
+        </p>
+      </div>
+      <div class="business__grid">
+        <article class="reveal"><h3>Cardápio organizado</h3><p>Produtos separados por categoria e com botão de pedido.</p></article>
+        <article class="reveal"><h3>WhatsApp inteligente</h3><p>Mensagem pronta com itens, quantidades e total estimado.</p></article>
+        <article class="reveal"><h3>Painel admin</h3><p>Prévia de área administrativa para cadastrar produtos.</p></article>
+      </div>
+    </section>
+
+    <section class="location" id="localizacao">
+      <div class="reveal">
+        <span>Localização</span>
+        <h2>Sorvetes Bêjo</h2>
+        <p>Endereço oficial entra aqui na versão final.</p>
+      </div>
+      <a href="https://www.google.com/maps" target="_blank" rel="noopener">Abrir rota</a>
+    </section>
+  </main>
+
+  <aside class="cart" id="cart">
+    <div class="cart__header">
+      <div>
+        <span>Seu pedido</span>
+        <strong id="cartCount">0 itens</strong>
+      </div>
+      <button id="closeCart" aria-label="Fechar pedido">×</button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__footer">
+      <div class="cart__total">
+        <span>Total estimado</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button id="sendOrder" class="btn btn-primary">Enviar pedido no WhatsApp</button>
+      <small>O atendimento confirma disponibilidade, valores e forma de entrega.</small>
+    </div>
+  </aside>
+
+  <button class="cart-float" id="openCart">
+    🛒 <span id="cartBadge">0</span>
+  </button>
+
+  <div class="modal" id="productModal">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" data-close-modal>×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal__body">
+        <span id="modalCategory"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <strong id="modalPrice"></strong>
+        <button id="modalAdd" class="btn btn-primary">Adicionar ao pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div>
+      <strong>Sorvetes Bêjo</strong>
+      <p>Site demonstrativo criado para apresentar uma solução vendável de cardápio digital.</p>
+    </div>
+    <a href="admin.html">Acessar painel admin</a>
+  </footer>
+
+  <script src="js/products.js?v=bejo-1"></script>
+  <script src="js/app.js?v=bejo-1"></script>
+</body>
+</html>

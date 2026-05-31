@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Admin | Sorvetes Bêjo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=bejo-1" />
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <a href="index.html" class="brand"><span>Bêjo</span><small>Voltar ao site</small></a>
+    <button id="clearDemo" class="btn btn-secondary">Resetar produtos demo</button>
+  </header>
+
+  <main class="admin-shell">
+    <section class="admin-intro">
+      <span>Painel administrativo demonstrativo</span>
+      <h1>Cadastro de produtos</h1>
+      <p>
+        Esta área funciona com LocalStorage para demonstração. Na versão profissional, os dados devem ir para Supabase com login, RLS, policies e bucket de imagens.
+      </p>
+    </section>
+
+    <section class="admin-grid">
+      <form class="admin-form" id="productForm">
+        <h2>Novo produto</h2>
+
+        <label>
+          Nome do produto
+          <input type="text" id="productName" placeholder="Ex: Açaí 500ml" required>
+        </label>
+
+        <label>
+          Descrição
+          <textarea id="productDescription" placeholder="Descreva o produto" required></textarea>
+        </label>
+
+        <label>
+          Categoria
+          <select id="productCategory" required>
+            <option value="sorvetes">Sorvetes</option>
+            <option value="acai">Açaí</option>
+            <option value="milkshake">Milk-shake</option>
+            <option value="combos">Combos</option>
+          </select>
+        </label>
+
+        <label>
+          Preço
+          <input type="number" step="0.01" id="productPrice" placeholder="12.90" required>
+        </label>
+
+        <label>
+          URL da imagem
+          <input type="url" id="productImage" placeholder="https://...">
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="productAvailable" checked>
+          Produto disponível
+        </label>
+
+        <button class="btn btn-primary" type="submit">Salvar produto</button>
+      </form>
+
+      <section class="admin-list">
+        <h2>Produtos cadastrados</h2>
+        <div id="adminProducts"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/products.js?v=bejo-1"></script>
+  <script src="js/admin.js?v=bejo-1"></script>
+</body>
+</html>
